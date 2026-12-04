@@ -1,0 +1,290 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --blue: #2447c5;
+  --blue-dark: #1a359b;
+  --ink: #1b2238;
+  --grey: #55607a;
+  --line: #dde2ee;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", Arial, sans-serif;
+  color: var(--ink);
+  background: #f3f5fa;
+  line-height: 1.5;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* header */
+.top {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 0;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--blue);
+}
+
+/* heading area */
+.pricing {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+  text-align: center;
+}
+
+.pricing h2 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+
+.intro {
+  max-width: 34rem;
+  margin: 0 auto 2rem;
+  color: var(--grey);
+  font-size: 1.1rem;
+}
+
+/* monthly / yearly switch */
+.toggle {
+  display: inline-flex;
+  padding: 4px;
+  background: #e3e8f3;
+  border-radius: 999px;
+}
+
+.toggle button {
+  padding: 0.65rem 1.6rem;
+  font: inherit;
+  font-weight: 700;
+  color: #3b4561;
+  background: transparent;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.toggle button.active {
+  background: var(--blue);
+  color: #fff;
+}
+
+.save-note {
+  margin: 0.75rem 0 3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #15803d;
+}
+
+/* cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  text-align: left;
+}
+
+.plan {
+  position: relative;
+  padding: 2.25rem 1.75rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgba(27, 34, 56, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plan:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(27, 34, 56, 0.15);
+}
+
+/* the popular card is a bit bigger and has a blue border */
+.plan-popular {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  border: 2px solid var(--blue);
+}
+
+.plan h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.plan-desc {
+  color: var(--grey);
+  min-height: 3rem;
+}
+
+/* ribbons */
+.ribbon {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.3rem 1.1rem;
+  font-size: 0.85rem;
+  font-weight: 800;
+  white-space: nowrap;
+  border-radius: 999px;
+}
+
+.ribbon-popular {
+  background: #f5b324;
+  color: var(--ink);
+}
+
+.ribbon-value {
+  background: #15803d;
+  color: #fff;
+}
+
+/* price */
+.price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.4rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.currency {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.price {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.unit {
+  color: var(--grey);
+  font-weight: 600;
+}
+
+/* feature list */
+.features {
+  margin-bottom: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.features li {
+  padding: 0.35rem 0 0.35rem 1.75rem;
+  position: relative;
+}
+
+.features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  font-weight: 800;
+  color: #15803d;
+}
+
+/* call to action buttons */
+.btn {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--blue);
+  background: #fff;
+  border: 2px solid var(--blue);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn:hover {
+  background: var(--blue);
+  color: #fff;
+}
+
+.btn-main {
+  background: var(--blue);
+  color: #fff;
+}
+
+.btn-main:hover {
+  background: var(--blue-dark);
+  border-color: var(--blue-dark);
+}
+
+/* footer */
+.bottom {
+  padding: 1.5rem 1.25rem 2.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--grey);
+}
+
+/* tablets and phones: one column, popular plan first */
+@media (max-width: 800px) {
+  .pricing h2 {
+    font-size: 1.9rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+    max-width: 28rem;
+    margin: 0 auto;
+    gap: 2rem;
+  }
+
+  .plan-popular {
+    order: -1;
+    padding-top: 2.25rem;
+    padding-bottom: 2.25rem;
+  }
+
+  .plan-desc {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .price {
+    font-size: 2.6rem;
+  }
+}
+
+/* people who don't want animations */
+@media (prefers-reduced-motion: reduce) {
+  .plan,
+  .btn,
+  .toggle button {
+    transition: none;
+  }
+
+  .plan:hover {
+    transform: none;
+  }
+}

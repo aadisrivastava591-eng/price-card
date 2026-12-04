@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stackly - Plans and Pricing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="top">
+    <h1 class="logo">Stackly</h1>
+  </header>
+
+  <main>
+    <section class="pricing">
+      <h2>Pick the plan that fits your team</h2>
+      <p class="intro">Start small and upgrade whenever you need more room. Cancel anytime.</p>
+
+      <div class="toggle" role="group" aria-label="Billing period">
+        <button type="button" id="monthly" class="active" aria-pressed="true">Monthly</button>
+        <button type="button" id="yearly" aria-pressed="false">Yearly</button>
+      </div>
+      <p class="save-note">Pay yearly and save 20%</p>
+
+      <div class="cards">
+
+        <!-- Starter -->
+        <article class="plan">
+          <h3>Starter</h3>
+          <p class="plan-desc">For people who are just getting started.</p>
+          <p class="price-row">
+            <span class="currency">₹</span>
+            <span class="price" data-monthly="299" data-yearly="2870">299</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>1 active project</li>
+            <li>2 team members</li>
+            <li>5 GB storage</li>
+            <li>Basic reports</li>
+            <li>Email support</li>
+          </ul>
+          <button type="button" class="btn">Choose Starter</button>
+        </article>
+
+        <!-- Pro (the popular one) -->
+        <article class="plan plan-popular">
+          <span class="ribbon ribbon-popular">Popular</span>
+          <h3>Pro</h3>
+          <p class="plan-desc">For small teams that ship often.</p>
+          <p class="price-row">
+            <span class="currency">₹</span>
+            <span class="price" data-monthly="799" data-yearly="7670">799</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>10 active projects</li>
+            <li>10 team members</li>
+            <li>50 GB storage</li>
+            <li>Advanced reports</li>
+            <li>Priority email support</li>
+          </ul>
+          <button type="button" class="btn btn-main">Choose Pro</button>
+        </article>
+
+        <!-- Team -->
+        <article class="plan">
+          <span class="ribbon ribbon-value">Best Value</span>
+          <h3>Team</h3>
+          <p class="plan-desc">For growing teams that need more space.</p>
+          <p class="price-row">
+            <span class="currency">₹</span>
+            <span class="price" data-monthly="1499" data-yearly="14390">1,499</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>Unlimited projects</li>
+            <li>50 team members</li>
+            <li>500 GB storage</li>
+            <li>Custom reports</li>
+            <li>Phone and chat support</li>
+          </ul>
+          <button type="button" class="btn">Choose Team</button>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <p>Practice project. All prices and plans are made up.</p>
+  </footer>
+
+</body>
+</html>
